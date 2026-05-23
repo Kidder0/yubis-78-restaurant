@@ -1,0 +1,6 @@
+{
+  "name": "Yubis 78 Restaurant",
+  "description": "Premium luxury website for Yubi's 78, a fine-dining Italian restaurant in Journal Square, Jersey City. Features interactive menus, local reviews, and a table reservation engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

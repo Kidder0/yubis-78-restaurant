@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --color-gold-50: #fcfaf2;
+  --color-gold-100: #f6eed5;
+  --color-gold-200: #eddba8;
+  --color-gold-300: #e0c273;
+  --color-gold-400: #cfa145;
+  --color-gold-500: #c5a059; /* Luxury warm muted gold */
+  --color-gold-600: #a17d3b;
+  --color-gold-700: #7b5d27;
+  --color-gold-800: #554019;
+  --color-gold-900: #2d210b;
+}
+
+@layer base {
+  body {
+    background-color: #050505;
+    color: #f5f2ed;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Custom fade effects and smooth behaviors */
+.luxury-gradient-overlay {
+  background: linear-gradient(to top, rgba(5, 5, 5, 1) 0%, rgba(5, 5, 5, 0.4) 60%, rgba(5, 5, 5, 0.8) 100%);
+}
+
+.luxury-text-glow {
+  text-shadow: 0 0 10px rgba(197, 160, 89, 0.2);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #c5a059;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a17d3b;
+}
+
